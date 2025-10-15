@@ -1,2 +1,2 @@
 # seetheeyess-design.github.io
-Official website of Seetheeyess Design Team – elegant, professional, and easy to remember.
+In less than one minute, I can analyze your phone’s activity — for security testing purposes.”
